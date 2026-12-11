@@ -1,0 +1,40 @@
+# Python temporary files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+local.settings.json
+*.key
+*.pem
+
+# Raw source datasets
+data/raw/olist/*.csv
+
+# Generated data
+data/processed/
+data/rejected/
+
+# Databricks temporary files
+**/checkpoints/
+**/_checkpoint/
+*.log
+
+# Terraform generated files
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+
+# IDE settings
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
